@@ -1,0 +1,892 @@
+/* =========================================================
+   CS6.302 — SOFTWARE SYSTEM DEVELOPMENT
+   Clean modern course website stylesheet
+   ========================================================= */
+
+/* ---------- RESET ---------- */
+.course-status {
+    margin-top: -5px;
+    text-align: left;
+    margin-left: 90px ;
+}
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #f5f7fb;
+    color: #172033;
+    font-family:
+        Inter,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        Helvetica,
+        Arial,
+        sans-serif;
+
+    font-size: 16px;
+    line-height: 1.7;
+
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+
+/* ---------- GLOBAL ELEMENTS ---------- */
+
+a {
+    color: #2563eb;
+    text-decoration: none;
+    transition:
+        color 0.2s ease,
+        background-color 0.2s ease,
+        border-color 0.2s ease;
+}
+
+a:hover {
+    color: #1d4ed8;
+    text-decoration: underline;
+}
+
+p {
+    margin: 0 0 18px;
+}
+
+h1,
+h2,
+h3 {
+    line-height: 1.25;
+    color: #0f172a;
+}
+
+h1,
+h2,
+h3,
+p {
+    overflow-wrap: break-word;
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.site-header {
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(59, 130, 246, 0.18),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #0f172a,
+            #172554
+        );
+
+    color: white;
+
+    padding: 70px 24px 60px;
+
+    border-bottom: 4px solid #3b82f6;
+}
+
+.site-header h1 {
+    max-width: 1180px;
+    margin: 0 auto 12px;
+
+    color: white;
+
+    font-size: clamp(2rem, 4vw, 3.3rem);
+    font-weight: 800;
+
+    letter-spacing: -1px;
+}
+
+.site-header h2 {
+    max-width: 1180px;
+    margin: 0 auto 18px;
+
+    color: #dbeafe;
+
+    font-size: clamp(1rem, 2vw, 1.35rem);
+    font-weight: 500;
+}
+
+.site-header p {
+    max-width: 1180px;
+    margin: 0 auto;
+
+    color: #93c5fd;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   NAVIGATION
+   ========================================================= */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+
+    width: 100%;
+
+    padding: 10px 16px;
+
+    background: rgba(255, 255, 255, 0.94);
+    border-bottom: 1px solid #e2e8f0;
+
+    box-shadow: 0 4px 18px rgba(15, 23, 42, 0.06);
+
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+
+    overflow-x: auto;
+}
+
+.navbar a {
+    flex: 0 0 auto;
+
+    padding: 9px 14px;
+
+    color: #475569;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    white-space: nowrap;
+
+    border-radius: 8px;
+}
+
+.navbar a:hover {
+    color: #1d4ed8;
+    background: #eff6ff;
+    text-decoration: none;
+}
+
+
+/* =========================================================
+   MAIN CONTENT
+   ========================================================= */
+
+main {
+    width: min(1180px, calc(100% - 32px));
+    margin: 40px auto 80px;
+}
+
+
+/* ---------- SECTIONS ---------- */
+
+.section {
+    margin-bottom: 36px;
+
+    padding: 34px;
+
+    background: #ffffff;
+
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+
+    box-shadow:
+        0 2px 5px rgba(15, 23, 42, 0.03),
+        0 12px 35px rgba(15, 23, 42, 0.04);
+
+    scroll-margin-top: 90px;
+}
+
+.section > h2,
+.section-heading h2 {
+    margin-top: 0;
+    margin-bottom: 22px;
+
+    font-size: clamp(1.5rem, 2.5vw, 2rem);
+    font-weight: 750;
+
+    letter-spacing: -0.4px;
+}
+
+.section > h2::after,
+.section-heading h2::after {
+    content: "";
+
+    display: block;
+
+    width: 42px;
+    height: 4px;
+
+    margin-top: 10px;
+
+    background: #2563eb;
+    border-radius: 20px;
+}
+
+.section h3 {
+    margin-top: 28px;
+    margin-bottom: 10px;
+
+    font-size: 1.1rem;
+}
+
+.section p {
+    color: #475569;
+}
+
+
+/* =========================================================
+   SECTION HEADER
+   ========================================================= */
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+
+    margin-bottom: 24px;
+}
+
+.section-heading h2 {
+    margin-bottom: 0;
+}
+
+.section-heading > a {
+    flex: 0 0 auto;
+
+    padding: 7px 12px;
+
+    background: #eff6ff;
+
+    border: 1px solid #dbeafe;
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.section-heading > a:hover {
+    background: #dbeafe;
+    text-decoration: none;
+}
+
+
+/* =========================================================
+   LECTURE / LAB INFORMATION
+   ========================================================= */
+
+#lecture ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+
+    margin: 24px 0;
+    padding: 0;
+
+    list-style: none;
+}
+
+#lecture li {
+    padding: 20px;
+
+    background: #f8fafc;
+
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #2563eb;
+
+    border-radius: 12px;
+
+    color: #475569;
+}
+
+#lecture li strong {
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: #0f172a;
+    font-size: 1rem;
+}
+
+.email {
+    padding: 3px 7px;
+
+    background: #f1f5f9;
+
+    border-radius: 5px;
+
+    color: #334155;
+
+    font-family:
+        ui-monospace,
+        SFMono-Regular,
+        Menlo,
+        Monaco,
+        Consolas,
+        monospace;
+
+    font-size: 0.9em;
+
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================================================
+   COURSE POLICY
+   ========================================================= */
+
+.policy-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.policy-item {
+    min-width: 0;
+
+    padding: 24px;
+
+    background: #f8fafc;
+
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.policy-item:hover {
+    transform: translateY(-2px);
+
+    border-color: #bfdbfe;
+
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.08);
+}
+
+.policy-item h3 {
+    margin-top: 0;
+    margin-bottom: 14px;
+
+    color: #1e3a8a;
+    font-size: 1.05rem;
+}
+
+.policy-item p {
+    font-size: 0.94rem;
+}
+
+
+/* =========================================================
+   TABLES
+   ========================================================= */
+
+/*
+   IMPORTANT:
+   Your HTML already has:
+
+   <div class="table-container">
+       <table>...</table>
+   </div>
+
+   This wrapper is what prevents tables from breaking
+   the entire page on small screens.
+*/
+
+.table-container {
+    width: 100%;
+    max-width: 100%;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    margin-top: 20px;
+
+    border: 1px solid #dbe2ea;
+    border-radius: 12px;
+
+    background: #ffffff;
+
+    -webkit-overflow-scrolling: touch;
+
+    /* Makes scrollbar less visually aggressive */
+    scrollbar-width: thin;
+    scrollbar-color: #cbd5e1 transparent;
+}
+
+.table-container::-webkit-scrollbar {
+    height: 8px;
+}
+
+.table-container::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.table-container::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 20px;
+}
+
+.data-table {
+    width: 100%;
+
+    /*
+       Don't force tiny columns.
+       Browser will keep the table readable.
+    */
+    min-width: 760px;
+
+    border-collapse: separate;
+    border-spacing: 0;
+
+    font-size: 14px;
+
+    background: white;
+}
+
+
+/* ---------- TABLE HEADER ---------- */
+
+.data-table thead th {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+
+    padding: 14px 16px;
+
+    background: #0f172a;
+    color: #ffffff;
+
+    border-bottom: 1px solid #1e293b;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    text-align: left;
+
+    white-space: nowrap;
+}
+
+
+/* ---------- TABLE CELLS ---------- */
+
+.data-table td {
+    padding: 13px 16px;
+
+    color: #475569;
+
+    border-bottom: 1px solid #e8edf3;
+
+    vertical-align: middle;
+
+    /*
+       Allows long lecture names to wrap.
+    */
+    overflow-wrap: break-word;
+}
+
+.data-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* ---------- TABLE ROWS ---------- */
+
+.data-table tbody tr {
+    transition: background-color 0.15s ease;
+}
+
+.data-table tbody tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+.data-table tbody tr:hover {
+    background: #eff6ff;
+}
+
+
+/* ---------- TABLE FIRST COLUMN ---------- */
+
+.data-table td:first-child {
+    color: #1e3a8a;
+    font-weight: 700;
+}
+
+
+/* ---------- TABLE LINKS ---------- */
+
+.data-table a {
+    display: inline-block;
+
+    margin: 2px 0;
+
+    padding: 3px 7px;
+
+    color: #2563eb;
+
+    border-radius: 5px;
+
+    font-weight: 600;
+}
+
+.data-table a:hover {
+    background: #dbeafe;
+    text-decoration: none;
+}
+
+
+/* =========================================================
+   SCHEDULE TABLE
+   ========================================================= */
+
+.schedule-table {
+    min-width: 900px;
+}
+
+.schedule-table th:nth-child(1),
+.schedule-table td:nth-child(1) {
+    width: 90px;
+}
+
+.schedule-table th:nth-child(2),
+.schedule-table td:nth-child(2) {
+    width: 120px;
+}
+
+.schedule-table th:nth-child(3),
+.schedule-table td:nth-child(3) {
+    width: 100px;
+}
+
+.schedule-table th:nth-child(4),
+.schedule-table td:nth-child(4) {
+    min-width: 250px;
+}
+
+
+/* =========================================================
+   STAFF
+   ========================================================= */
+
+.staff-group {
+    margin-top: 22px;
+    padding: 22px;
+
+    background: #f8fafc;
+
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+}
+
+.staff-group h3 {
+    margin: 0 0 10px;
+
+    color: #1e3a8a;
+}
+
+.staff-group p {
+    margin: 0;
+
+    line-height: 2;
+}
+
+.staff-group a {
+    display: inline-block;
+
+    margin: 2px 3px 2px 0;
+    padding: 3px 7px;
+
+    border-radius: 5px;
+
+    font-weight: 600;
+}
+
+.staff-group a:hover {
+    background: #dbeafe;
+    text-decoration: none;
+}
+
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+.site-footer {
+    margin-top: 60px;
+
+    padding: 50px 24px;
+
+    background: #0f172a;
+
+    color: #94a3b8;
+}
+
+.important-links,
+.footer-meta {
+    width: min(1180px, 100%);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.important-links {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+
+    margin-bottom: 40px;
+}
+
+.important-links h3 {
+    grid-column: 1 / -1;
+
+    margin: 0 0 8px;
+
+    color: white;
+    font-size: 1.2rem;
+}
+
+.important-links a {
+    display: block;
+
+    padding: 14px 16px;
+
+    background: #172033;
+
+    border: 1px solid #263449;
+    border-radius: 10px;
+
+    color: #bfdbfe;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.important-links a:hover {
+    background: #1e293b;
+    border-color: #3b82f6;
+
+    color: white;
+
+    text-decoration: none;
+}
+
+.footer-meta {
+    padding-top: 25px;
+
+    border-top: 1px solid #263449;
+
+    text-align: center;
+
+    font-size: 13px;
+}
+
+.footer-meta p {
+    color: #94a3b8;
+}
+
+.footer-meta a {
+    color: #93c5fd;
+}
+
+.footer-meta > a {
+    display: inline-block;
+
+    margin-bottom: 20px;
+
+    padding: 8px 14px;
+
+    background: #1e293b;
+
+    border: 1px solid #334155;
+    border-radius: 8px;
+}
+
+.footer-meta > a:hover {
+    background: #2563eb;
+    border-color: #2563eb;
+
+    color: white;
+
+    text-decoration: none;
+}
+
+
+/* =========================================================
+   RESPONSIVE — TABLETS
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    main {
+        width: min(100% - 24px, 760px);
+        margin-top: 24px;
+    }
+
+    .site-header {
+        padding: 50px 20px 45px;
+    }
+
+    .section {
+        padding: 26px;
+    }
+
+    .policy-list {
+        grid-template-columns: 1fr;
+    }
+
+    #lecture ul {
+        grid-template-columns: 1fr;
+    }
+
+    .important-links {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+/* =========================================================
+   RESPONSIVE — MOBILE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+    body {
+        font-size: 15px;
+    }
+
+    html {
+        scroll-padding-top: 65px;
+    }
+
+    .site-header {
+        padding: 38px 18px 34px;
+    }
+
+    .site-header h1 {
+        font-size: 2rem;
+        letter-spacing: -0.7px;
+    }
+
+    .site-header h2 {
+        font-size: 1rem;
+    }
+
+    .navbar {
+        justify-content: flex-start;
+
+        padding: 8px 10px;
+
+        gap: 2px;
+    }
+
+    .navbar a {
+        padding: 8px 11px;
+        font-size: 13px;
+    }
+
+    main {
+        width: calc(100% - 20px);
+
+        margin-top: 16px;
+        margin-bottom: 45px;
+    }
+
+    .section {
+        margin-bottom: 20px;
+        padding: 20px;
+
+        border-radius: 12px;
+    }
+
+    .section-heading {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .section-heading > a {
+        align-self: flex-start;
+    }
+
+    .policy-list {
+        gap: 14px;
+    }
+
+    .policy-item {
+        padding: 18px;
+    }
+
+    #lecture li {
+        padding: 16px;
+    }
+
+    /*
+       Tables deliberately remain wider than the screen.
+       User can swipe horizontally instead of getting
+       microscopic/fuzzy columns.
+    */
+
+    .table-container {
+        margin-left: 0;
+        margin-right: 0;
+
+        border-radius: 10px;
+    }
+
+    .data-table {
+        min-width: 720px;
+    }
+
+    .schedule-table {
+        min-width: 900px;
+    }
+
+    .data-table thead th,
+    .data-table td {
+        padding: 11px 12px;
+    }
+
+    .important-links {
+        grid-template-columns: 1fr;
+    }
+
+    .site-footer {
+        padding: 38px 18px;
+    }
+}
+
+
+/* =========================================================
+   VERY SMALL PHONES
+   ========================================================= */
+
+@media (max-width: 380px) {
+
+    .site-header h1 {
+        font-size: 1.7rem;
+    }
+
+    .section {
+        padding: 16px;
+    }
+
+    .data-table {
+        min-width: 680px;
+    }
+}
